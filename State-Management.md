@@ -1,4 +1,4 @@
-![add a state](http://i2.tietuku.com/b357e63f9c95ae66.jpg)
+![add a state](http://i2.tietuku.com/9d48d83ba34e352f.jpg)
 ![state pane](http://i2.tietuku.com/6542846306efacb9.jpg)
 
 ### add a new state
