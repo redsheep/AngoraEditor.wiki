@@ -5,9 +5,9 @@
 ***
 
 ### start server
-* python server.py
+     python server.py
 
 ***
 
 ### start client
-* visit page localhost:8080/main
+     localhost:8080/main
