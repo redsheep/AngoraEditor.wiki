@@ -6,7 +6,7 @@
 ### create a new project
 ![new project](http://i2.tietuku.com/56593627ce836b40.jpg)
 
-enter a project new, resolution and other properties of game.
+enter a project name, resolution and other properties of game.
 (physics engine only support arcade and p2js now)
 
 the files of new project will store in your 'workspace' directory
