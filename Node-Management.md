@@ -12,7 +12,8 @@ in the new node select dialog, double click the node type you want to add into g
 ***
 
 ### remove a node
-click the 'remove'('X') button to remove a node from current state.
+click the 'remove'('X') button to remove selected node from current state.
+you can also right click on the selected node(in node tree or main game pane) and remove the node with context menu.
 
 (note: the resources of node will not be removed.)
 
