@@ -1,7 +1,3 @@
-## Installation
-
-***
-
 ### requirement
 * python 2.7 (jsmin plugin)
 * firefox 30+
