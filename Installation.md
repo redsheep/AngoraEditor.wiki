@@ -1,5 +1,5 @@
 ### requirement
-* python 2.7 (jsmin plugin)
+* python 2.7
 * firefox 30+
 
 ***
